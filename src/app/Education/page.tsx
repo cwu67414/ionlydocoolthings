@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export default function EducationPage() {
   const timeline = [
     {
@@ -65,12 +66,12 @@ export default function EducationPage() {
       </div>
 
       {/* Back to home */}
-      <a
+      <Link
         href="/"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         ← Back to Home
-      </a>
+      </Link>
     </main>
   );
 }

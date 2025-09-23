@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export default function GamesPage() {
   const games = [
     {
@@ -44,14 +45,14 @@ export default function GamesPage() {
             {/* Text section */}
             <div>
               <h2 className="text-xl font-semibold">
-                <a
+                <Link
                   href={game.link}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-blue-600 hover:underline"
                 >
                   {game.title}
-                </a>
+                </Link>
               </h2>
               <p className="text-gray-600 mt-2">{game.description}</p>
               <p className="text-gray-500 mt-2 text-sm">
@@ -90,12 +91,12 @@ export default function GamesPage() {
       </div>
 
       {/* Back to home */}
-      <a
+      <Link
         href="/"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         ← Back to Home
-      </a>
+      </Link>
     </main>
   );
 }

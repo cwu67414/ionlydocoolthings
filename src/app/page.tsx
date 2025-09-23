@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import Chat from "../components/Chat";
 
 export default function Home() {
@@ -14,51 +15,51 @@ export default function Home() {
 
       {/* Categories grid */}
       <div className="mt-12 grid grid-cols-2 gap-6 text-center">
-        <a
+        <Link
           href="/Projects"
           className="p-6 border rounded-xl shadow bg-white hover:bg-gray-100"
         >
           Projects
-        </a>
-        <a
+        </Link>
+        <Link
           href="/Papers"
           className="p-6 border rounded-xl shadow bg-white hover:bg-gray-100"
         >
           Papers
-        </a>
-        <a
+        </Link>
+        <Link
           href="/Education"
           className="p-6 border rounded-xl shadow bg-white hover:bg-gray-100"
         >
           Education
-        </a>
-        <a
+        </Link>
+        <Link
           href="/Movies"
           className="p-6 border rounded-xl shadow bg-white hover:bg-gray-100"
         >
           Movies
-        </a>
-        <a
+        </Link>
+        <Link
           href="/Games"
           className="p-6 border rounded-xl shadow bg-white hover:bg-gray-100"
         >
           Games
-        </a>
-        <a
+        </Link>
+        <Link
           href="/Photography"
           className="p-6 border rounded-xl shadow bg-white hover:bg-gray-100"
         >
           Photography
-        </a>
+        </Link>
       </div>
 
       {/* Contact button */}
-      <a
+      <Link
         href="/contact"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         Contact Me
-      </a>
+      </Link>
     </main>
   );
 }

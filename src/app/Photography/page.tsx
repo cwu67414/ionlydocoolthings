@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export default function Home() {
   return (
     <main className="flex flex-col items-center justify-start min-h-screen p-8 bg-gray-50">
@@ -49,12 +50,12 @@ export default function Home() {
       </div>
 
       {/* Contact button */}
-      <a
+      <Link
         href="/contact"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         Contact Me
-      </a>
+      </Link>
     </main>
   );
 }

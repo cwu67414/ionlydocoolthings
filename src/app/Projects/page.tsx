@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export default function ProjectsPage() {
   const projects = [
     // --- MLE Projects ---
@@ -7,6 +8,7 @@ export default function ProjectsPage() {
       description:
         "Developing a novel diffusion-model-based computer vision pipeline for denoising and particle picking in cryogenic electron microscopy (cryo-EM) images. Replacing conventional Noise2Noise approaches with target score matching for improved biological particle reconstruction. Also generated synthetic cryo-ET datasets using PolNet to support deep learning development.",
     },
+    
     {
       title: "NeuroMechatronics Lab – Neural Modeling",
       timeframe: "May 2025 – Present | Carnegie Mellon University",
@@ -90,12 +92,12 @@ export default function ProjectsPage() {
       </div>
 
       {/* Back to home */}
-      <a
+      <Link
         href="/"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         ← Back to Home
-      </a>
+      </Link>
     </main>
   );
 }

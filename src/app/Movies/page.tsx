@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export default function MoviesPage() {
   const movies = [
     {
@@ -29,14 +30,14 @@ export default function MoviesPage() {
           >
             <h2 className="text-xl font-semibold">
               {movie.link !== "#" ? (
-                <a
+                <Link
                   href={movie.link}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-blue-600 hover:underline"
                 >
                   {movie.title}
-                </a>
+                </Link>
               ) : (
                 movie.title
               )}
@@ -68,12 +69,12 @@ export default function MoviesPage() {
       </div>
 
       {/* Back to home */}
-      <a
+      <Link
         href="/"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         ← Back to Home
-      </a>
+      </Link>
     </main>
   );
 }

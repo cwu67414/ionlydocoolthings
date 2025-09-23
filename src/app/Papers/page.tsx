@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export default function PapersPage() {
   return (
     <main className="flex flex-col items-center justify-start min-h-screen p-8 bg-gray-50">
@@ -10,14 +11,14 @@ export default function PapersPage() {
         {/* Paper 1 */}
         <div className="p-6 bg-white shadow rounded-xl hover:bg-gray-50">
           <h2 className="text-xl font-semibold">
-            <a
+            <Link
               href="https://drpress.org/ojs/index.php/HSET/article/view/10294"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 hover:underline"
             >
               Optimization of Ambient Acoustics in Los Angeles Restaurant by Material Selection
-            </a>
+            </Link>
           </h2>
           <p className="text-gray-600 mt-2">
             Published as an extension of my final project in the USC graduate class
@@ -33,7 +34,7 @@ export default function PapersPage() {
         {/* Paper 2 */}
         <div className="p-6 bg-white shadow rounded-xl hover:bg-gray-50">
           <h2 className="text-xl font-semibold">
-            <a
+            <Link
               href="https://pubs.acs.org/doi/abs/10.1021/acsnano.4c16874"
               target="_blank"
               rel="noopener noreferrer"
@@ -41,7 +42,7 @@ export default function PapersPage() {
             >
               Strain-Insensitive, Air-Stable Stretchable Carbon Nanotube-Based Synaptic
               Transistors Array via Direct Microfabrication for Neuromorphic Computing
-            </a>
+            </Link>
           </h2>
           <p className="text-gray-600 mt-2">
             Published in <em>ACS Nano</em>, developed during my undergrad while working in
@@ -57,12 +58,12 @@ export default function PapersPage() {
       </div>
 
       {/* Back to home */}
-      <a
+      <Link
         href="/"
         className="mt-12 px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700"
       >
         ← Back to Home
-      </a>
+      </Link>
     </main>
   );
 }
