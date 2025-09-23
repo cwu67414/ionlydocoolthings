@@ -56,9 +56,7 @@ export default function MoviesPage() {
                   width="100%"
                   height="400"
                   scrolling="no"
-                  border={0}
                   frameBorder="no"
-                  framespacing={0}
                   allowFullScreen
                   className="rounded-lg border"
                 ></iframe>
