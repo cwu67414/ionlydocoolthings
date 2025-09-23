@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-ionlydocoolthings-dev-1041c-authRole",
+      "UnauthRoleArn": "arn:aws:iam::031857856071:role/amplify-ionlydocoolthings-dev-1041c-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::031857856071:role/amplify-ionlydocoolthings-dev-1041c-authRole",
+      "Region": "us-east-2",
+      "DeploymentBucketName": "amplify-ionlydocoolthings-dev-1041c-deployment",
+      "UnauthRoleName": "amplify-ionlydocoolthings-dev-1041c-unauthRole",
+      "StackName": "amplify-ionlydocoolthings-dev-1041c",
+      "StackId": "arn:aws:cloudformation:us-east-2:031857856071:stack/amplify-ionlydocoolthings-dev-1041c/205b9cf0-9817-11f0-9691-062921e7efef",
+      "AmplifyAppId": "d6hwz0rkmmqwl"
+    },
+    "categories": {
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d6hwz0rkmmqwl",
+          "type": "cicd"
+        }
+      }
+    }
+  }
+}
