@@ -9,6 +9,8 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
     let messages = body.messages;
+    console.log("API key loaded?", !!process.env.OPENAI_API_KEY);
+    console.log("Received messages:", messages);
 
     // 🔹 Ensure messages is always an array of { role, content }
     if (!Array.isArray(messages)) {

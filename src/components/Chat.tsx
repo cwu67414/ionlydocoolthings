@@ -22,7 +22,7 @@ export default function Chat() {
       body: JSON.stringify({
         messages: [
           ...newMessages.map((m) => ({
-            role: m.role,
+            role: "user",
             content: m.content,
           })),
         ],
