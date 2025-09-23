@@ -14,7 +14,7 @@ export async function POST(req: NextRequest) {
     if (!Array.isArray(messages)) {
       messages = [{ role: "user", content: String(messages || "Hi") }];
     } else {
-      messages = messages.map((m: any) => ({
+      messages = messages.map((m: { role?: string; content?: string }) => ({
         role: m.role || "user",
         content: String(m.content || ""),
       }));
@@ -43,7 +43,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({
       reply: completion.choices[0].message?.content ?? "⚠️ No reply",
     });
-  } catch (err: any) {
+  } catch (err: unknown) {
     console.error("Chat API error:", err);
     return NextResponse.json(
       { reply: "⚠️ Something went wrong. Please try again." },
