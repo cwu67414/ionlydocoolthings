@@ -12,7 +12,7 @@ export default function Chat() {
 
     const newMessages = [
       ...messages,
-      { role: "user" as "user", content: input }
+      { role: "user" as const, content: input }
     ];
     setMessages(newMessages);
 
